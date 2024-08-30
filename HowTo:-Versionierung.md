@@ -1,0 +1,1 @@
+Wir orientieren uns bei der Arbeit an BITS am [gitflow-workflow](https://www.atlassian.com/de/git/tutorials/comparing-workflows/gitflow-workflow).
