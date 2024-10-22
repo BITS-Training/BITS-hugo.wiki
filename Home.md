@@ -1,1 +1,1 @@
-Welcome to the BITS-hugo wiki!
+Willkommen beim BITS-hugo Wiki!
