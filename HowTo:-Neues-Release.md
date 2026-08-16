@@ -13,4 +13,6 @@
 4. Taggen des aktuellen commits mit der Versionsnummer "vX.Y.Z"
    - Release wird erstellt
    - bits-training.de wird aktualisiert
-4. Anpassen des Release mit Beschreibung
+5. Anpassen des Release mit Beschreibung
+6. Aufräumen der Versionsbezogenen Branches
+7. Anlegen eines neuen versionsbezogenen Branches bei Bedarf
